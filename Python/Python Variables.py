@@ -26,7 +26,6 @@ if 4 > 2:
  print("Python"); print("is") ;print("Interesting") 
 
  # missing the  ; between the statements cuases a "SyntaxError: invalid syntax"
-
  #python output is  print();
 
 
@@ -69,3 +68,28 @@ if a = 4
    A = "JRF"
    A will not overide a 
 """
+#Many variables in Python
+j,k,l= "Orange", "Banana", "Money"
+print(j)
+print(k)
+print(l)
+
+#many variabels inside a array
+
+x1 = ["Learn","Learn2","Learn3"]
+y,z,x = x1
+print(y)
+print(z)
+print(x)
+
+#global key word for variables
+x = 65
+
+def func1():
+ global x 
+ x = 400
+
+func1()
+print(x )
+
+
